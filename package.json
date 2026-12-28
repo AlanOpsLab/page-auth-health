@@ -1,0 +1,46 @@
+{
+  "name": "page-auth-health",
+  "version": "0.1.0",
+  "description": "登录/续期健康看板：每个账号的凭证有效期、续期失败、厂商拒绝与模型 hold，一眼看清谁的登录要出事。Sign-in health board: credential expiry, renewal failures, vendor refusals and model holds, per account.",
+  "main": "./index.mjs",
+  "type": "module",
+  "magpie": {
+    "name": "登录健康",
+    "summary": {
+      "en": "Sign-in health board: credential expiry, renewal failures, vendor refusals and model holds, per account",
+      "zh": "每个账号的凭证有效期、续期失败、厂商拒绝与模型 hold，一眼看清谁的登录要出事"
+    },
+    "page": {
+      "title": "登录健康",
+      "titles": {
+        "en": "Auth Health",
+        "zh": "登录健康"
+      },
+      "file": "./page/index.html",
+      "icon": "./page/icon.svg",
+      "service": {
+        "port": 3524,
+        "option": "port"
+      }
+    },
+    "options": {
+      "port": 3524,
+      "logPath": ""
+    },
+    "permissions": [],
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I4MmY2IiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICA8cGF0aCBkPSJNMTIgM2w3IDN2NWMwIDQuNC0zIDguMi03IDEwLTQtMS44LTctNS42LTctMTBWNmw3LTN6IiAvPgogIDxwYXRoIGQ9Ik04LjUgMTJoMmwxLTIgMS41IDQgMS0yaDEuNSIgLz4KPC9zdmc+Cg=="
+  },
+  "engines": {
+    "magpie": ">=0.1.1340"
+  },
+  "keywords": [
+    "magpie",
+    "magpie-page",
+    "magpie-plugin"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlanOpsLab/page-auth-health.git"
+  }
+}

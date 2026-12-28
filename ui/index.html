@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>登录健康</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>
+        <span class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l7 3v5c0 4.4-3 8.2-7 10-4-1.8-7-5.6-7-10V6l7-3z" />
+            <path d="M8.5 12h2l1-2 1.5 4 1-2h1.5" />
+          </svg>
+        </span>
+        <span id="title">登录健康</span>
+      </h1>
+      <div class="totals" id="totals"></div>
+    </header>
+
+    <section id="notice" hidden></section>
+
+    <section>
+      <h2 id="accounts-h">账号</h2>
+      <div id="accounts" class="grid"></div>
+    </section>
+
+    <section id="holds-section" hidden>
+      <h2 id="holds-h">模型 hold（未解开）</h2>
+      <div class="tablewrap">
+        <table id="holds">
+          <thead>
+            <tr>
+              <th id="th-provider">服务</th>
+              <th id="th-model">模型</th>
+              <th id="th-until">到</th>
+              <th id="th-count">次数</th>
+              <th id="th-last">最近</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      <span id="built"></span>
+      <span id="refresh-in"></span>
+    </footer>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
